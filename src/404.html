@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="color-scheme" content="light">
+<title>Page not found · The Office of Sam Solomon</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400&display=swap">
+<link rel="icon" href="/favicon.svg?v=3" type="image/svg+xml">
+<link rel="icon" href="/favicon.png?v=3" type="image/png" sizes="64x64">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
+<style>
+  /* Served by Cloudflare Pages for any path that doesn't exist, with a 404 status.
+     Same tokens and pill button as the homepage (src/template.html). */
+  *, *::before, *::after { box-sizing: border-box; }
+  :root {
+    --bg-default: #f0f2ec;          /* bg/default */
+    --bg-none: rgba(255, 255, 255, 0); /* bg/none */
+    --bg-knockout: #0066da;         /* bg/knockout */
+    --bg-knockout-strong: #0052ae;  /* bg/knockout-strong */
+    --content-default: #0066da;     /* content/default */
+    --content-knockout: #f0f2ec;    /* content/knockout */
+    --border-default: #0066da;      /* border/default */
+    --border-subtle: #7caefa;       /* border/subtle */
+    --border-strong: #0052ae;       /* border/strong */
+    --font: "Geist", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    --text-default: 400 18px/24px var(--font);
+    --text-heading: 400 40px/44px var(--font);
+    --page-margin: 40px;
+  }
+  body {
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    background: var(--bg-default);
+    color: var(--content-default);
+    font: var(--text-default);
+  }
+  .page {
+    min-height: 100svh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 64px;
+    padding-block: var(--page-margin);
+    padding-left: max(var(--page-margin), env(safe-area-inset-left, 0px));
+    padding-right: max(var(--page-margin), env(safe-area-inset-right, 0px));
+    max-width: 1440px;
+    margin: 0 auto;
+  }
+  h1 { margin: 0; font: var(--text-default); }
+  .message { display: flex; flex-direction: column; align-items: flex-start; gap: 24px; }
+  .message h2 { margin: 0; font: var(--text-heading); letter-spacing: -1px; }
+  .message p { margin: 0; max-width: 32em; }
+  a { color: inherit; }
+  a:focus-visible { outline: 2px solid var(--border-subtle); outline-offset: 2px; }
+  .button {
+    display: inline-flex;
+    align-items: center;
+    padding: 11px 15px;
+    border: 1px solid var(--border-subtle);
+    border-radius: 999px;
+    background: var(--bg-none);
+    color: var(--content-default);
+    font: var(--text-default);
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease;
+  }
+  .button:hover, .button:active {
+    background: var(--bg-knockout);
+    border-color: var(--border-default);
+    color: var(--content-knockout);
+  }
+  .button:active { background: var(--bg-knockout-strong); border-color: var(--border-strong); }
+  @media (max-width: 680px) { :root { --page-margin: 20px; } }
+  @media (prefers-reduced-motion: reduce) { .button { transition: none; } }
+</style>
+</head>
+<body>
+<div class="page">
+  <header><h1><a href="/" style="text-decoration: none">The Office of Sam Solomon</a></h1></header>
+  <main class="message">
+    <h2>Page not found</h2>
+    <p>There’s nothing at this address. It may have moved, or the link may be mistyped.</p>
+    <a class="button" href="/">Back to the homepage</a>
+  </main>
+  <div></div>
+</div>
+</body>
+</html>
